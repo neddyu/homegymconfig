@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash /home/user/homegymconfig/scripts/check-monday-scan.sh"
+          }
+        ]
+      }
+    ]
+  }
+}
