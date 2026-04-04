@@ -4,7 +4,7 @@
 
 MARKER_FILE="$HOME/.claude-weekly-scan-last-run"
 TODAY=$(date +%Y-%m-%d)
-DAY_OF_WEEK=$(date +%u)  # 1=Monday ... 7=Sunday
+DAY_OF_WEEK="${FORCE_DAY_OF_WEEK:-$(date +%u)}"  # 1=Monday ... 7=Sunday; override with FORCE_DAY_OF_WEEK for testing
 
 if [[ "$DAY_OF_WEEK" == "1" ]]; then
   LAST_RUN=$(cat "$MARKER_FILE" 2>/dev/null || echo "never")
